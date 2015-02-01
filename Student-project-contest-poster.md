@@ -1,0 +1,1 @@
+![Poster](https://github.com/taivokasper/coinbase-traders/blob/master/poster/coinbaseTraders.png)
